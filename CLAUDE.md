@@ -1,13 +1,13 @@
-# athera-client-__CLIENT__
+# athera-client-demo3
 
-Client repo for **__CLIENT__** (created by `make client-new` in athera-infra). Client profile below; platform rules in `~/work/athera/CLAUDE.md` and `~/work/athera/clients/CLAUDE.md`.
+Client repo for **demo3** (created by `make client-new` in athera-infra). Client profile below; platform rules in `~/work/athera/CLAUDE.md` and `~/work/athera/clients/CLAUDE.md`.
 
 ## Client profile
 | Item | Value |
 |---|---|
-| Mode | __MODE__ (shared = DB on odoo-shared, no custom addons · dedicated = own container from this repo's image) |
-| Domains | __DOMAINS__ |
-| Databases | `__CLIENT___prod` (Postgres role: `odoo_shared` in shared mode, `__CLIENT__` in dedicated mode) |
+| Mode | shared (shared = DB on odoo-shared, no custom addons · dedicated = own container from this repo's image) |
+| Domains | `demo3.athera-digital.com` |
+| Databases | `demo3_prod` (Postgres role: `odoo_shared` in shared mode, `demo3` in dedicated mode) |
 | Modules | athera_base (+ list installed modules here) |
 | Special rules | none yet |
 
@@ -31,4 +31,4 @@ Odoo targets print n/a while `odoo/addons` has no module.
 
 ## Rules
 - Never touch another client's repo, DB, files or `.env`.
-- Deploy: tag `v*` → `deploy.yml` → `athera-deploy client-__CLIENT__ <tag>` (repo variable `APP`, set only for dedicated clients).
+- Deploy: tag `v*` → `deploy.yml` → `athera-deploy client-demo3 <tag>` (repo variable `APP`, set only for dedicated clients).
